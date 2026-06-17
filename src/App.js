@@ -1,24 +1,16 @@
 import logo from './logo.svg';
 import './App.css';
-
+import Layer3 from './Layer3';
+import CardCon from './card/CardCon';
+import ToDoCard from './card/ToDoCard';
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <div class="bg-primary p-4" >
+      <div className='card card-body'>
+        <h1>RRGI</h1>
+        </div>
+     <CardCon/>
+          </div>
   );
 }
 
